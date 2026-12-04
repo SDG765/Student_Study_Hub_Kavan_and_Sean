@@ -2,6 +2,7 @@
 :root { font-family: Arial, sans-serif; color: #e2e8f0; background: #121212; }
 body { max-width: 850px; margin: 32px auto; padding: 0 20px; }
 header, main, footer { background: #1e293b; padding: 20px 26px; margin-bottom: 14px; border-radius: 10px; }
+a { color: #93c5fd; }
 nav a { margin-right: 15px; color: #93c5fd; }
 nav a:hover { text-decoration: none; color: #bfdbfe; }
 .card { border-left: 4px solid #60a5fa; padding: 10px 14px; background: #334155; border-radius: 8px; }
