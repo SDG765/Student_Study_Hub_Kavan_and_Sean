@@ -1,9 +1,10 @@
 /* Shared repository starter styles: make small, meaningful changes through Git. */
-:root { font-family: Arial, sans-serif; color: #253044; background: #f5f7fa; }
+:root { font-family: Arial, sans-serif; color: #e2e8f0; background: #121212; }
 body { max-width: 850px; margin: 32px auto; padding: 0 20px; }
-header, main, footer { background: white; padding: 20px 26px; margin-bottom: 14px; border-radius: 10px; }
-nav a { margin-right: 15px; color: #1662a6; }
-nav a:hover { text-decoration: none; }
-.card { border-left: 4px solid #1662a6; padding: 10px 14px; background: #eef5fc; }
-footer { font-size: 0.9rem; color: #506078; }
+header, main, footer { background: #1e293b; padding: 20px 26px; margin-bottom: 14px; border-radius: 10px; }
+a { color: #93c5fd; }
+nav a { margin-right: 15px; color: #93c5fd; }
+nav a:hover { text-decoration: none; color: #bfdbfe; }
+.card { border-left: 4px solid #60a5fa; padding: 10px 14px; background: #334155; border-radius: 8px; }
+footer { font-size: 0.9rem; color: #94a3b8; }
 /* Team task: improve one or two visible styles; keep the site readable. */
