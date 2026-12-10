@@ -6,5 +6,6 @@ a { color: #93c5fd; }
 nav a { margin-right: 15px; color: #93c5fd; }
 nav a:hover { text-decoration: none; color: #bfdbfe; }
 .card { border-left: 4px solid #60a5fa; padding: 10px 14px; background: #334155; border-radius: 8px; }
+li { margin-bottom: 8px; }
 footer { font-size: 0.9rem; color: #94a3b8; }
 /* Team task: improve one or two visible styles; keep the site readable. */
