@@ -1,11 +1,14 @@
 # Student Study Hub
 
-**Project topic:** Student Study Hub (same topic for every team)  
-**Team members:** [Student A] and [Student B]  
-**Repository URL:** [add GitHub link]
+**Project topic:** Student Study Hub
+**Team members:** Sean De Guzman and Kavan Patel
+**Repository URL:** https://github.com/SDG765/Student_Study_Hub_Kavan_and_Sean 
 
 ## Purpose
-This small website is a practice artifact for collaborative Git and GitHub workflows. Visual sophistication is not graded.
+The Student Study Hub is a small website that provides students with practical study tips and useful learning resources to help them develop effective study habits, manage their time, and prepare for exams.
+
+This project also demonstrates collaborative Git and GitHub workflows, including feature branches, issues, pull requests, peer reviews, and merge conflict resolution.
+
 
 ## Pages
 - `index.html` - main overview
@@ -32,8 +35,17 @@ If your repository or GitHub Project board is private, grant the instructor acce
 - Do any `git revert` demonstration on a separate branch, and merge through a reviewed PR.
 
 ## Release
-**Version:** [add tag when released]  
-**Summary:** [describe finished changes]
+**Version:** v1.0  
+**Summary:**
+- Added two practical study tips to the homepage.
+- Added W3Schools and Khan Academy as learning resources.
+- Updated the About page with additional study information.
+- Applied a dark colour scheme and improved website styling.
+- Combined both students' homepage introductions through merge conflict resolution.
+- Removed leftover placeholder text from the Learning Resources page.
+- Improved list item spacing for better readability.
+- Updated project documentation.
 
 ## Sources (if applicable)
-Add URLs for any facts/images/content drawn from other sources. Do not include copyrighted materials without permission.
+- W3Schools: https://www.w3schools.com/
+- Khan Academy: https://www.khanacademy.org/
